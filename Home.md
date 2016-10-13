@@ -16,3 +16,10 @@ The cordova plugin is the actionsheet, it can give these choices to the user: sh
 
 # Screen shot:
 https://github.com/wangchen2317199/Lab-7/tree/master/Screenshots
+![Login](https://github.com/wangchen2317199/Lab-7/blob/master/Screenshots/Login.png)
+![Loginwithmenu](https://github.com/wangchen2317199/Lab-7/blob/master/Screenshots/Loginwithmenu.png)
+![Register](https://github.com/wangchen2317199/Lab-7/blob/master/Screenshots/Register.png)
+![HomePage](https://github.com/wangchen2317199/Lab-7/blob/master/Screenshots/HomePage.png)
+![Actionsheet](https://github.com/wangchen2317199/Lab-7/blob/master/Screenshots/Actionsheet.png)
+![Grade](https://github.com/wangchen2317199/Lab-7/blob/master/Screenshots/Grade.png)
+![Stastic](https://github.com/wangchen2317199/Lab-7/blob/master/Screenshots/Stastic.png)
